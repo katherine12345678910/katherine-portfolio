@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="zh-Hant" data-lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07070a">
+  <title>Katherine M. Tsai 蔡牧蓉 — Artist-Founder, UI/UX &amp; Digital Products</title>
+  <meta name="description" content="蔡牧蓉 Katherine M. Tsai — 國立臺北教育大學藝術與造形設計學系、Noky 產品團隊共同創辦人與 UI/UX 設計師、2026 永續創新智慧黑客松冠軍＆亞軍、7,113+ IG 藝術創作者。把藝術做成真正上線、讓人想買單的產品。">
+  <meta property="og:title" content="Katherine M. Tsai 蔡牧蓉 — Art That Ships.">
+  <meta property="og:description" content="Artist-Founder · UI/UX Designer · 2026 Hackathon Double Winner · Creator of Noky Habits &amp; Meetable UI.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/noky-hero.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@300;400;500;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Tactile film grain & ambient canvas -->
+  <div class="grain" aria-hidden="true"></div>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Glass Nav -->
+  <header class="site-nav" id="siteNav">
+    <a href="#top" class="brand" aria-label="Katherine M. Tsai Home">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="brand-word">KATHERINE</span>
+      <span class="brand-pixel">_26</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="#products" data-zh="產品" data-en="Products">產品</a>
+      <a href="#thesis" data-zh="優勢" data-en="Thesis">優勢</a>
+      <a href="#systems" data-zh="品牌與策展" data-en="Systems">品牌與策展</a>
+      <a href="#gallery" data-zh="作品集" data-en="Gallery">作品集</a>
+      <a href="#timeline" data-zh="經歷" data-en="Timeline">經歷</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language">
+        <span class="lang-pill active" data-l="zh">繁中</span>
+        <span class="lang-pill" data-l="en">EN</span>
+      </button>
+      <button type="button" class="nav-cta" id="openBriefBtn" data-zh="投資人摘要" data-en="Investor Brief">投資人摘要</button>
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <a href="#products" data-zh="產品" data-en="Products">產品</a>
+    <a href="#thesis" data-zh="優勢" data-en="Thesis">優勢</a>
+    <a href="#systems" data-zh="品牌與策展" data-en="Systems">品牌與策展</a>
+    <a href="#gallery" data-zh="作品集" data-en="Gallery">作品集</a>
+    <a href="#timeline" data-zh="經歷" data-en="Timeline">經歷</a>
+    <a href="#contact" data-zh="聯絡" data-en="Contact">聯絡</a>
+  </div>
+
+  <main id="top">
+    <!-- ==================== ACT 01: HERO ==================== -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy-col">
+          <div class="eyebrow-badge reveal">
+            <span class="pulse-dot"></span>
+            <span data-zh="台北・開放合作與產品投資洽談" data-en="TAIPEI · OPEN FOR COLLAB &amp; PRODUCT BACKING">台北・開放合作與產品投資洽談</span>
+          </div>
+
+          <h1 class="hero-title reveal delay-1">
+            <span class="title-line" data-zh="把藝術，" data-en="ART THAT">把藝術，</span>
+            <span class="title-line accent-serif" data-zh="做成會賣的產品。" data-en="actually ships.">做成會賣的產品。</span>
+          </h1>
+
+          <p class="hero-lead reveal delay-2"
+             data-zh="我是蔡牧蓉（Katherine M. Tsai）。擁有 10 年美術科班與創作訓練、7,113+ IG 追蹤社群，並共同創辦 Noky 產品團隊，負責 UI/UX 與視覺體驗——從 App Store 上架的 <strong>Noky Habits</strong>、雙語約時間工具 <strong>Meetable</strong>，到 <strong>2026 永續創新智慧黑客松包辦冠亞軍</strong>，讓美感直接轉化為產品力。"
+             data-en="I'm Katherine M. Tsai (蔡牧蓉). With 10+ years of fine-art training, a 7,113+ art community, and co-founding the Noky product team, I turn visual taste into real, shipped software — from <strong>Noky Habits</strong> on the App Store and bilingual <strong>Meetable</strong>, to a <strong>1st &amp; 2nd place double win at the 2026 Hackathon</strong>.">
+            我是蔡牧蓉（Katherine M. Tsai）。擁有 10 年美術科班與創作訓練、7,113+ IG 追蹤社群，並共同創辦 Noky 產品團隊，負責 UI/UX 與視覺體驗——從 App Store 上架的 <strong>Noky Habits</strong>、雙語約時間工具 <strong>Meetable</strong>，到 <strong>2026 永續創新智慧黑客松包辦冠亞軍</strong>，讓美感直接轉化為產品力。
+          </p>
+
+          <div class="hero-ctas reveal delay-3">
+            <a href="#products" class="btn btn-primary">
+              <span data-zh="體驗線上產品" data-en="Play Live Demos">體驗線上產品</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <button type="button" class="btn btn-ghost" id="heroBriefBtn">
+              <span data-zh="查看 30 秒投資簡報" data-en="30-Sec Pitch Brief">查看 30 秒投資簡報</span>
+            </button>
+          </div>
+
+          <div class="hero-proof-row reveal delay-3">
+            <span class="proof-chip"><span class="chip-k">IG</span> @_vann1sa · 7,113+</span>
+            <span class="proof-chip"><span class="chip-k">NTUE</span> GPA 4.08 · Rank 12/36</span>
+            <span class="proof-chip"><span class="chip-k">APP</span> Noky Habits · Meetable</span>
+          </div>
+        </div>
+
+        <!-- 3D Floating Hero Showcase Stack -->
+        <div class="hero-stage reveal delay-2" id="heroStage" aria-label="Featured works showcase">
+          <div class="stage-glow" aria-hidden="true"></div>
+
+          <figure class="hero-card hc-back-left tilt-card" data-lightbox-id="tracking-angel">
+            <img src="assets/art-tracking-angel.jpg" alt="Tracking Angel-1* Acrylic Painting 2026">
+            <figcaption><span>Tracking Angel-1*</span><small>Acrylic · 2026</small></figcaption>
+          </figure>
+
+          <figure class="hero-card hc-back-right tilt-card" data-lightbox-id="summer-cat">
+            <img src="assets/art-summer-cat.jpg" alt="夏天與貓 Digital Illustration 2026">
+            <figcaption><span>夏天與貓 Summer &amp; Cat</span><small>Digital · 2026</small></figcaption>
+          </figure>
+
+          <figure class="hero-card hc-main tilt-card" id="heroMainCard">
+            <img src="assets/noky-hero.jpg" alt="Noky Habits App Store Showcase designed by Katherine M. Tsai">
+            <div class="hc-badge-live">
+              <span class="pulse-dot"></span>
+              <span data-zh="APP STORE 已上架 · 2026.09" data-en="LIVE ON APP STORE · 2026.09">APP STORE 已上架 · 2026.09</span>
+            </div>
+            <figcaption>
+              <strong>Noky Habits</strong>
+              <small data-zh="共同創辦・UI/UX &amp; 商店視覺設計" data-en="Co-founder · UI/UX &amp; Storefront">共同創辦・UI/UX &amp; 商店視覺設計</small>
+            </figcaption>
+          </figure>
+
+          <div class="floating-stat fs-1">
+            <span class="fs-num">1st &amp; 2nd</span>
+            <span class="fs-lbl" data-zh="2026 永續黑客松" data-en="2026 Hackathon">2026 永續黑客松</span>
+          </div>
+          <div class="floating-stat fs-2">
+            <span class="fs-num">26K+</span>
+            <span class="fs-lbl" data-zh="最高 Reels 觀看" data-en="Top Reel Views">最高 Reels 觀看</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Infinite Marquee Ticker -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>NOKY HABITS · APP STORE</span><i class="sep">✦</i>
+          <span>MEETABLE.NOKY.DEV</span><i class="sep">✦</i>
+          <span>2026 HACKATHON 1ST &amp; 2ND</span><i class="sep">✦</i>
+          <span>@_VANN1SA · 7,113+ FOLLOWERS</span><i class="sep">✦</i>
+          <span>NTUE GPA 4.08 · RANK 12/36</span><i class="sep">✦</i>
+          <span>ONE SIX 體育表演總設計</span><i class="sep">✦</i>
+          <span>滑行維度 SLIDING DIMENSION</span><i class="sep">✦</i>
+          <span>MIDNIGHT PLATFORM (3D BLENDER)</span><i class="sep">✦</i>
+          <span>NOKY HABITS · APP STORE</span><i class="sep">✦</i>
+          <span>MEETABLE.NOKY.DEV</span><i class="sep">✦</i>
+          <span>2026 HACKATHON 1ST &amp; 2ND</span><i class="sep">✦</i>
+          <span>@_VANN1SA · 7,113+ FOLLOWERS</span><i class="sep">✦</i>
+          <span>NTUE GPA 4.08 · RANK 12/36</span><i class="sep">✦</i>
+          <span>ONE SIX 體育表演總設計</span><i class="sep">✦</i>
+          <span>滑行維度 SLIDING DIMENSION</span><i class="sep">✦</i>
+          <span>MIDNIGHT PLATFORM (3D BLENDER)</span><i class="sep">✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ACT 02: TRACTION METRICS ==================== -->
+    <section class="metrics-band">
+      <div class="container metrics-grid">
+        <div class="metric-item reveal">
+          <div class="metric-val" data-count="7113" data-suffix="+">7,113+</div>
+          <div class="metric-label" data-zh="Instagram 藝術追蹤者 (@_vann1sa)" data-en="Art Community Followers (@_vann1sa)">Instagram 藝術追蹤者 (@_vann1sa)</div>
+          <div class="metric-sub" data-zh="91 篇貼文・天然產品發布流量池" data-en="91 posts · Built-in organic launchpad">91 篇貼文・天然產品發布流量池</div>
+        </div>
+        <div class="metric-item reveal delay-1">
+          <div class="metric-val" data-count="26" data-suffix="K+">26K+</div>
+          <div class="metric-label" data-zh="單支 Reels 最高觀看次數" data-en="Peak Instagram Reel Views">單支 Reels 最高觀看次數</div>
+          <div class="metric-sub" data-zh="多支內容突破 4K–9.9K 觀看" data-en="Multiple reels hitting 4K–9.9K views">多支內容突破 4K–9.9K 觀看</div>
+        </div>
+        <div class="metric-item reveal delay-2">
+          <div class="metric-val" data-static="1st &amp; 2nd">1st &amp; 2nd</div>
+          <div class="metric-label" data-zh="2026 永續創新智慧黑客松" data-en="2026 Sustainability Hackathon">2026 永續創新智慧黑客松</div>
+          <div class="metric-sub" data-zh="團隊雙提案同時包辦冠軍與亞軍" data-en="Double win with two team entries">團隊雙提案同時包辦冠軍與亞軍</div>
+        </div>
+        <div class="metric-item reveal delay-3">
+          <div class="metric-val" data-static="4.08">4.08</div>
+          <div class="metric-label" data-zh="國北教大 GPA (班排 12/36)" data-en="NTUE GPA (Rank 12/36)">國北教大 GPA (班排 12/36)</div>
+          <div class="metric-sub" data-zh="平均 88.79・68 學分 (EMI/英語全 A+)" data-en="Avg 88.79 · 68 credits (EMI English A+)">平均 88.79・68 學分 (EMI/英語全 A+)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ACT 03: FLAGSHIP PRODUCTS & LIVE DEMOS ==================== -->
+    <section class="products-section" id="products">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-idx">01</span><span data-zh="數位產品與互動體驗" data-en="SHIPPED PRODUCTS &amp; LIVE DEMOS">數位產品與互動體驗</span></div>
+            <h2 class="section-title" data-zh="不只好看，<br><em>點下去就知道為什麼會上癮。</em>" data-en="Don't just look.<br><em>Feel why users stay.</em>">不只好看，<br><em>點下去就知道為什麼會上癮。</em></h2>
+          </div>
+          <p class="section-desc"
+             data-zh="在同質化嚴重的效率與習慣 App 市場中，我們用「手感」與「藝術級視覺」做出差異化。以下可直接體驗我設計的產品核心互動。"
+             data-en="In crowded productivity categories, tactile delight and distinct visual identity create real retention. Try the interactive concepts below right here.">
+            在同質化嚴重的效率與習慣 App 市場中，我們用「手感」與「藝術級視覺」做出差異化。以下可直接體驗我設計的產品核心互動。
+          </p>
+        </div>
+
+        <!-- Product 01: Noky Habits (Featured Interactive Case Study) -->
+        <article class="product-showcase reveal">
+          <div class="ps-info">
+            <div class="ps-meta">
+              <span class="tag tag-live"><span class="pulse-dot"></span>App Store · 2026.09</span>
+              <span class="tag">Productivity</span>
+              <span class="tag">iOS 18+</span>
+              <span class="tag tag-money" data-zh="買斷制 $4.99 USD" data-en="Lifetime $4.99 USD">買斷制 $4.99 USD</span>
+            </div>
+            <h3>Noky Habits</h3>
+            <p class="ps-tagline" data-zh="把枯燥的日常打卡，變成一戳就破的療癒泡泡。" data-en="Habits, in bubbles. Daily goals you actually want to pop.">把枯燥的日常打卡，變成一戳就破的療癒泡泡。</p>
+            <p class="ps-body"
+               data-zh="與夥伴共同創辦 <strong>Noky 產品團隊</strong>（開發夥伴：闕以諾 Ino Chueh），由我主導 App 整體 UI/UX 設計、角色視覺、社交互動流程與 App Store 上架展示圖。支援單人／雙人共同習慣、戳好友提醒（Poke）與跨裝置同步，已成功上架 App Store 並設計一次性買斷變現流程（Figma 設計稿：$4.99 Lifetime，原價 $9.99）。"
+               data-en="Co-founded the <strong>Noky product team</strong> (engineering with Ino Chueh), leading full UI/UX design, tactile visual language, social habit flows, and App Store showcase art. Features bubble check-ins, shared habits with friends, Poke nudges, and cross-device sync. Designed for clean monetization (Figma showcase: $4.99 Lifetime vs. $9.99 list).">
+              與夥伴共同創辦 <strong>Noky 產品團隊</strong>（開發夥伴：闕以諾 Ino Chueh），由我主導 App 整體 UI/UX 設計、角色視覺、社交互動流程與 App Store 上架展示圖。支援單人／雙人共同習慣、戳好友提醒（Poke）與跨裝置同步，已成功上架 App Store 並設計一次性買斷變現流程（Figma 設計稿：$4.99 Lifetime，原價 $9.99）。
+            </p>
+            <div class="ps-highlights">
+              <div><strong data-zh="我的角色" data-en="My Role">我的角色</strong><span data-zh="共同創辦・UI/UX・視覺與商店圖" data-en="Co-founder · UI/UX · Visual &amp; Store Art">共同創辦・UI/UX・視覺與商店圖</span></div>
+              <div><strong data-zh="核心差異化" data-en="Key Edge">核心差異化</strong><span data-zh="遊戲化泡泡回饋＋社交責任感" data-en="Tactile bubble joy + friend accountability">遊戲化泡泡回饋＋社交責任感</span></div>
+              <div><strong data-zh="商業模式" data-en="Monetization">商業模式</strong><span data-zh="免費下載 + App 內購" data-en="Free + In-App Purchases">免費下載 + App 內購</span></div>
+            </div>
+            <div class="ps-actions">
+              <a href="https://apps.apple.com/us/search?term=Noky+Habits" target="_blank" rel="noreferrer" class="btn btn-primary btn-sm">
+                <span data-zh="在 App Store 搜尋" data-en="Find on App Store">在 App Store 搜尋</span> ↗
+              </a>
+              <button type="button" class="btn btn-ghost btn-sm" data-lightbox-src="assets/noky-screens.jpg" data-lightbox-title="Noky Habits — App Store Preview &amp; Monetization UI" data-lightbox-meta="Figma UI/UX · 2026" data-lightbox-desc="Full App Store screenshot deck designed by Katherine M. Tsai, showcasing bubble check-ins, shared friend lists, and the $4.99 Lifetime unlock screen.">
+                <span data-zh="查看完整介面稿" data-en="View Full UI Deck">查看完整介面稿</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- LIVE INTERACTIVE BUBBLE POP DEMO -->
+          <div class="ps-interactive bubble-lab" id="bubbleLab">
+            <div class="lab-header">
+              <div>
+                <span class="lab-kicker" data-zh="互動體驗・點擊泡泡打卡" data-en="LIVE DEMO · TAP TO POP">互動體驗・點擊泡泡打卡</span>
+                <strong id="bubbleStatus" data-zh="今日進度：0 / 5" data-en="Today: 0 / 5">今日進度：0 / 5</strong>
+              </div>
+              <button type="button" class="lab-reset" id="resetBubbles" data-zh="重置" data-en="Reset">重置</button>
+            </div>
+
+            <div class="bubble-arena" id="bubbleArena" role="group" aria-label="Interactive Noky Habits bubbles">
+              <button type="button" class="habit-bubble b1" data-habit="drink">
+                <span class="b-emoji">💧</span>
+                <span class="b-text" data-zh="喝水 2L" data-en="Drink 2L">喝水 2L</span>
+                <span class="b-streak">🔥 12</span>
+              </button>
+              <button type="button" class="habit-bubble b2" data-habit="sketch">
+                <span class="b-emoji">🎨</span>
+                <span class="b-text" data-zh="草稿 30m" data-en="Sketch 30m">草稿 30m</span>
+                <span class="b-streak">🔥 24</span>
+              </button>
+              <button type="button" class="habit-bubble b3" data-habit="run">
+                <span class="b-emoji">🏃</span>
+                <span class="b-text" data-zh="晨跑 3km" data-en="Run 3km">晨跑 3km</span>
+                <span class="b-streak">🔥 4</span>
+              </button>
+              <button type="button" class="habit-bubble b4" data-habit="english">
+                <span class="b-emoji">📖</span>
+                <span class="b-text" data-zh="英文閱讀" data-en="Read 20m">英文閱讀</span>
+                <span class="b-streak">🔥 15</span>
+              </button>
+              <button type="button" class="habit-bubble b5" data-habit="sing">
+                <span class="b-emoji">🎵</span>
+                <span class="b-text" data-zh="練唱 15m" data-en="Sing 15m">練唱 15m</span>
+                <span class="b-streak">🔥 8</span>
+              </button>
+              <div class="bubble-complete" id="bubbleComplete" hidden>
+                <span class="bc-star">✦</span>
+                <strong data-zh="今日習慣全數破泡！" data-en="All habits popped!">今日習慣全數破泡！</strong>
+                <small data-zh="這就是讓使用者每天回來打開 App 的手感。" data-en="This tactile joy is why users come back daily.">這就是讓使用者每天回來打開 App 的手感。</small>
+              </div>
+            </div>
+
+            <div class="lab-footer">
+              <div class="progress-rail"><div class="progress-fill" id="bubbleProgress"></div></div>
+              <span class="sound-note" data-zh="含輕柔泡泡音效 ♫" data-en="Audio chime enabled ♫">含輕柔泡泡音效 ♫</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 02: Meetable (Live Interactive Availability Grid) -->
+        <article class="product-showcase reverse reveal">
+          <div class="ps-info">
+            <div class="ps-meta">
+              <span class="tag tag-live"><span class="pulse-dot"></span>Live Web App</span>
+              <span class="tag">meetable.noky.dev</span>
+              <span class="tag" data-zh="免登入・雙語" data-en="No-Login · Bilingual">免登入・雙語</span>
+            </div>
+            <h3>Meetable</h3>
+            <p class="ps-tagline" data-zh="比 When2Meet 更好用、手機也順到不行的約時間網站。" data-en="A calmer, mobile-first When2meet built for real groups.">比 When2Meet 更好用、手機也順到不行的約時間網站。</p>
+            <p class="ps-body"
+               data-zh="為了解決大學生與團隊聚會「手機超難拉格子」的痛點，與團隊共同開發免註冊雙語約時間工具 <strong>meetable.noky.dev</strong>。由我設計整套 Figma Web／Mobile UI 與極簡編輯風互動介面，並於 Dcard 台大板實測發布獲得熱烈回響。右側可直接點選格子模擬多人共同時段！"
+               data-en="Born from frustration with clunky mobile scheduling grids, we built <strong>meetable.noky.dev</strong> — a free, account-free, bilingual scheduler. I designed the complete desktop &amp; mobile UI system in Figma, validated publicly on Dcard NTU. Click or drag the grid beside to simulate finding group overlap!">
+              為了解決大學生與團隊聚會「手機超難拉格子」的痛點，與團隊共同開發免註冊雙語約時間工具 <strong>meetable.noky.dev</strong>。由我設計整套 Figma Web／Mobile UI 與極簡編輯風互動介面，並於 Dcard 台大板實測發布獲得熱烈回響。右側可直接點選格子模擬多人共同時段！
+            </p>
+            <div class="ps-actions">
+              <a href="https://meetable.noky.dev/" target="_blank" rel="noreferrer" class="btn btn-primary btn-sm">
+                <span data-zh="開啟 Meetable" data-en="Visit Meetable">開啟 Meetable</span> ↗
+              </a>
+              <button type="button" class="btn btn-ghost btn-sm" data-lightbox-src="assets/meetable-flow.jpg" data-lightbox-title="Meetable — Desktop Scheduling Flow" data-lightbox-meta="Web UI/UX · Figma 2026" data-lightbox-desc="Complete interactive scheduling flow designed by Katherine M. Tsai: group overlap heatmap, participant filter toggles, and personal drag-to-select availability.">
+                <span data-zh="檢視設計稿" data-en="Inspect Figma Flow">檢視設計稿</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="ps-interactive meetable-lab">
+            <div class="lab-header">
+              <div>
+                <span class="lab-kicker" data-zh="互動模擬・點擊選取你的空檔" data-en="INTERACTIVE · PAINT YOUR AVAILABILITY">互動模擬・點擊選取你的空檔</span>
+                <strong id="meetBestSlot" data-zh="最佳時段：週三 14:00 (3/4 人)" data-en="Best slot: Wed 14:00 (3/4)">最佳時段：週三 14:00 (3/4 人)</strong>
+              </div>
+              <div class="meet-avatars">
+                <span class="av" title="Ino">I</span>
+                <span class="av" title="Dylan">D</span>
+                <span class="av" title="Katherine">K</span>
+                <span class="av you" title="You">Y</span>
+              </div>
+            </div>
+            <div class="meet-grid" id="meetGrid" aria-label="Interactive scheduling heatmap"></div>
+            <div class="lab-footer">
+              <div class="heat-legend">
+                <span>0</span><i class="h0"></i><i class="h1"></i><i class="h2"></i><i class="h3"></i><i class="h4"></i><span>4/4</span>
+              </div>
+              <span class="sound-note" data-zh="模擬 4 人重疊空檔" data-en="Simulated 4-person overlap">模擬 4 人重疊空檔</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Secondary Shipped & Experimental Products Grid -->
+        <div class="sub-products-grid reveal">
+          <article class="sub-product-card tilt-card">
+            <div class="sp-top">
+              <span class="sp-icon pixel-mark">DEN</span>
+              <span class="tag">iOS 17+ / macOS</span>
+            </div>
+            <h4>Den — Focus Timer</h4>
+            <p data-zh="復古 LCD 像素風專注計時器。內建 <strong>17 隻可收集像素寵物角色</strong>（Boxy、Mochi 等）、孵化系統、8 人共學室、動態島與 iCloud 同步。不靠連續紀錄製造焦慮，用陪伴感留住專注。"
+               data-en="Retro LCD pixel-art focus timer featuring <strong>17 collectible pixel pets</strong>, egg hatching, 8-person study rooms, Dynamic Island Live Activities, and private iCloud sync — designed with zero streak anxiety.">
+              復古 LCD 像素風專注計時器。內建 <strong>17 隻可收集像素寵物角色</strong>（Boxy、Mochi 等）、孵化系統、8 人共學室、動態島與 iCloud 同步。不靠連續紀錄製造焦慮，用陪伴感留住專注。
+            </p>
+            <div class="sp-meta-row">
+              <span data-zh="角色美術 &amp; 體驗設計" data-en="Pixel Character &amp; UX">角色美術 &amp; 體驗設計</span>
+              <a href="https://apps.apple.com/us/search?term=Den+Focus+Timer" target="_blank" rel="noreferrer">App Store ↗</a>
+            </div>
+          </article>
+
+          <article class="sub-product-card tilt-card">
+            <div class="sp-top">
+              <span class="sp-icon pixel-mark">ㄅㄆㄇ</span>
+              <span class="tag" data-zh="實驗專案" data-en="Concept &amp; UI">實驗專案</span>
+            </div>
+            <h4>Light Bopomofo</h4>
+            <p data-zh="模糊注音輸入法概念產品。由我發想核心體驗與介面設計，並結合 AI 輔助開發完成原型驗證——探索更輕盈、低錯誤成本的繁體中文輸入互動。"
+               data-en="A fuzzy Bopomofo input method designed for faster, more forgiving Traditional Chinese typing. Concept &amp; UI by Katherine; implementation via AI-assisted collaboration.">
+              模糊注音輸入法概念產品。由我發想核心體驗與介面設計，並結合 AI 輔助開發完成原型驗證——探索更輕盈、低錯誤成本的繁體中文輸入互動。
+            </p>
+            <div class="sp-meta-row">
+              <span data-zh="概念發想 &amp; UI 設計" data-en="Concept &amp; Interface">概念發想 &amp; UI 設計</span>
+              <a href="https://lightbopomofo.noky.dev/" target="_blank" rel="noreferrer" data-zh="前往專案 ↗" data-en="Project ↗">前往專案 ↗</a>
+            </div>
+          </article>
+
+          <article class="sub-product-card tilt-card">
+            <div class="sp-top">
+              <span class="sp-icon pixel-mark">04</span>
+              <span class="tag" data-zh="創意程式" data-en="Creative Code">創意程式</span>
+            </div>
+            <h4>Y2K Lab &amp; Papercraft Film</h4>
+            <p data-zh="手刻 Y2K 復古互動網站（含踩地雷遊戲、客製游標粒子軌跡、動態唱片機）以及剪紙定格動畫短片《The Toughest Customer in Town》，把個人審美延伸至網頁與動態敘事。"
+               data-en="Hand-coded Y2K Neocities playground (with custom Minesweeper, cursor particles &amp; audio hub) plus the papercraft animated short <em>The Toughest Customer in Town</em>.">
+              手刻 Y2K 復古互動網站（含踩地雷遊戲、客製游標粒子軌跡、動態唱片機）以及剪紙定格動畫短片《The Toughest Customer in Town》，把個人審美延伸至網頁與動態敘事。
+            </p>
+            <div class="sp-meta-row">
+              <span data-zh="HTML/CSS/JS · 動態敘事" data-en="Web Craft · Motion">HTML/CSS/JS · 動態敘事</span>
+              <button type="button" class="link-btn" data-lightbox-src="assets/papercraft-sheet.jpg" data-lightbox-title="The Toughest Customer in Town" data-lightbox-meta="Papercraft Animation · 2026" data-lightbox-desc="Storyboard contact sheet for the Morninglight Bakery papercraft animated short.">
+                <span data-zh="檢視分鏡 ↗" data-en="Frames ↗">檢視分鏡 ↗</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ACT 04: THE FOUNDER'S EDGE (IVORY CONTRAST) ==================== -->
+    <section class="thesis-section" id="thesis">
+      <div class="container thesis-grid">
+        <div class="thesis-visual reveal">
+          <div class="thesis-img-frame" data-lightbox-src="assets/slide-about.jpg" data-lightbox-title="Artist Statement &amp; Self Portrait" data-lightbox-meta="NTUE Dept. of Arts &amp; Design" data-lightbox-desc="Bilingual artist statement paired with Katherine's ink wash self-portrait.">
+            <img src="assets/art-cobalt-girl.jpg" alt="女孩 Cobalt Portrait — Digital Painting by Katherine M. Tsai">
+            <div class="thesis-caption">
+              <span class="pixel-tag">ARTIST × DESIGNER</span>
+              <small data-zh="生於紐約州 · 長大於花蓮 · 就讀台北國北教大" data-en="Born in NY · Raised in Hualien · Based in Taipei">生於紐約州 · 長大於花蓮 · 就讀台北國北教大</small>
+            </div>
+          </div>
+          <div class="thesis-mini-pair">
+            <img src="assets/slide-folder-card.jpg" alt="Katherine Tsai 2026 Portfolio Identity Card" class="mini-card">
+            <img src="assets/slide-cover.jpg" alt="Katherine 2026 Pink 3D Envelope Cover" class="mini-card">
+          </div>
+        </div>
+
+        <div class="thesis-copy reveal delay-1">
+          <div class="eyebrow dark-eyebrow"><span class="eyebrow-idx">02</span><span data-zh="為什麼投資她做的產品" data-en="THE INVESTOR THESIS">為什麼投資她做的產品</span></div>
+          <h2 class="thesis-title" data-zh="大多數團隊懂技術卻無聊，<br>或有品味卻沒能力上線。" data-en="Most teams ship boring software,<br>or pretty decks that never ship.">大多數團隊懂技術卻無聊，<br>或有品味卻沒能力上線。</h2>
+          <p class="thesis-lead"
+             data-zh="我站在兩者交界：能手繪壓克力與 3D 動畫，也能自己畫 Figma、切介面、跟工程夥伴把 App 推進 App Store，並帶著 7,000+ 天然社群直接冷啟動。"
+             data-en="I live at the intersection: classically trained across acrylic, ink, printmaking &amp; 3D — yet fluent in Figma UI/UX, shipping real App Store &amp; web products with a 7,000+ organic audience ready on day one.">
+            我站在兩者交界：能手繪壓克力與 3D 動畫，也能自己畫 Figma、切介面、跟工程夥伴把 App 推進 App Store，並帶著 7,000+ 天然社群直接冷啟動。
+          </p>
+
+          <div class="pillars">
+            <div class="pillar">
+              <span class="pillar-num">01</span>
+              <div>
+                <h4 data-zh="無法被複製的視覺護城河" data-en="Unmistakable Visual Moat">無法被複製的視覺護城河</h4>
+                <p data-zh="從 10 年美術訓練與全國賽肯定淬鍊出的審美辨識度，讓軟體不再只是 AI 模板感工具，而是有靈魂的品牌 IP。"
+                   data-en="Ten years of fine-art rigor gives every product an original visual soul — impossible to mimic with generic SaaS templates.">
+                  從 10 年美術訓練與全國賽肯定淬鍊出的審美辨識度，讓軟體不再只是 AI 模板感工具，而是有靈魂的品牌 IP。
+                </p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">02</span>
+              <div>
+                <h4 data-zh="從概念到上線的高執行密度" data-en="Concept-to-Launch Velocity">從概念到上線的高執行密度</h4>
+                <p data-zh="黑客松雙提案同時拿下第 1、2 名；一年內橫跨 App Store 上架、雙語網站、滑板策展與 3D 動畫短片。"
+                   data-en="Two hackathon entries, 1st &amp; 2nd place. One year spanning an App Store launch, live web app, curated exhibition, and solo 3D film.">
+                  黑客松雙提案同時拿下第 1、2 名；一年內橫跨 App Store 上架、雙語網站、滑板策展與 3D 動畫短片。
+                </p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">03</span>
+              <div>
+                <h4 data-zh="自帶傳播力與跨文化敘事" data-en="Built-In Distribution &amp; Bilingual Edge">自帶傳播力與跨文化敘事</h4>
+                <p data-zh="出生於紐約州、國北教大 EMI 全英語繪本與英語課程皆 A+，具備雙語產品文案能力與 26K+ Reels 自然擴散力。"
+                   data-en="US-born bilingual storyteller (all A+ in NTUE English &amp; EMI courses) paired with 7.1K+ followers and 26K+ reel reach.">
+                  出生於紐約州、國北教大 EMI 全英語繪本與英語課程皆 A+，具備雙語產品文案能力與 26K+ Reels 自然擴散力。
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-chips">
+            <span>Figma UI/UX</span>
+            <span>Design Systems</span>
+            <span>Brand Identity</span>
+            <span>Blender 3D</span>
+            <span>SculptGL</span>
+            <span>ibisPaint</span>
+            <span>Acrylic / Ink / Watercolor</span>
+            <span>Printmaking</span>
+            <span>HTML / CSS / JS</span>
+            <span>AI-Assisted Prototyping</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ACT 05: BRAND SYSTEMS, EXHIBITIONS & 3D ==================== -->
+    <section class="systems-section" id="systems">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-idx">03</span><span data-zh="品牌識別・策展・3D 影像" data-en="BRAND SYSTEMS · EXHIBITION · 3D FILM">品牌識別・策展・3D 影像</span></div>
+            <h2 class="section-title" data-zh="能撐起整場大型活動的<br><em>完整視覺統籌力。</em>" data-en="Full-scale visual worlds,<br><em>from logo to gallery wall.</em>">能撐起整場大型活動的<br><em>完整視覺統籌力。</em></h2>
+          </div>
+          <p class="section-desc"
+             data-zh="不只會畫單張好圖，更擅長規劃整套可擴展的視覺系統——Logo、主視覺、周邊、展場空間與動態影像。"
+             data-en="Beyond standalone pieces: cohesive, scalable identity systems spanning logos, merchandise, physical exhibition spaces, and 3D cinema.">
+            不只會畫單張好圖，更擅長規劃整套可擴展的視覺系統——Logo、主視覺、周邊、展場空間與動態影像。
+          </p>
+        </div>
+
+        <div class="systems-bento">
+          <!-- Big Card: NTUE 116 ONE SIX -->
+          <article class="sys-card sys-wide reveal" data-lightbox-src="assets/design-onesix-brand.jpg" data-lightbox-title="NTUE 116《ONE SIX》體育表演 — 總設計師" data-lightbox-meta="Chief Designer · Complete Identity System" data-lightbox-desc="Full identity system for NTUE's 116th Sports Performance 《ONE SIX》: primary &amp; alternate logos, mascot illustrations, treasure-map frame templates, banners, posters, and program booklet.">
+            <div class="sys-media">
+              <img src="assets/design-onesix-brand.jpg" alt="NTUE 116 ONE SIX Brand Identity System">
+            </div>
+            <div class="sys-body">
+              <div class="ps-meta"><span class="tag tag-accent" data-zh="總設計師" data-en="Chief Designer">總設計師</span><span class="tag">NTUE 116</span></div>
+              <h3 data-zh="國北教體育表演 116 級《ONE SIX》" data-en="NTUE Sports Performance 116 《ONE SIX》">國北教體育表演 116 級《ONE SIX》</h3>
+              <p data-zh="獨立統籌整套大型活動視覺識別系統：主 Logo、航海冒險主視覺、全系列運動角色插畫、相框模板、布條、海報與節目冊。"
+                 data-en="Directed the entire identity system from concept to print: logo suite, flagship key visual, athlete character series, frame templates, stage banners, posters, and booklet.">
+                獨立統籌整套大型活動視覺識別系統：主 Logo、航海冒險主視覺、全系列運動角色插畫、相框模板、布條、海報與節目冊。
+              </p>
+              <div class="sys-thumbs">
+                <img src="assets/design-onesix-system.jpg" alt="ONE SIX Illustrations and Templates" data-lightbox-src="assets/design-onesix-system.jpg" data-lightbox-title="ONE SIX — 角色插畫與模板系統" data-lightbox-meta="Identity Assets · NTUE 116" data-lightbox-desc="Character illustrations for multiple athletic disciplines plus modular treasure-map &amp; nautical photo frame templates.">
+                <img src="assets/design-onesix-final.jpg" alt="ONE SIX Final Key Visual and Logo" data-lightbox-src="assets/design-onesix-final.jpg" data-lightbox-title="ONE SIX — 最終主視覺與 Logo 定稿" data-lightbox-meta="Final Key Visual · NTUE 116" data-lightbox-desc="Finalized ONE DREAM pirate-ship key visual and magnifying-glass 16 emblem.">
+              </div>
+            </div>
+          </article>
+
+          <!-- Sliding Dimension Exhibition -->
+          <article class="sys-card reveal delay-1" data-lightbox-src="assets/exhibition-sliding.jpg" data-lightbox-title="《滑行維度 Sliding Dimension》滑板藝術展" data-lightbox-meta="Co-Curator &amp; Key Visual · 2026.03.27–04.02" data-lightbox-desc="Exhibition held at NTUE Art Building Room 201 (2026.03.27–04.02). Co-planned event visuals, designed main poster, and exhibited the hand-painted skate deck 《宇宙大爆炸 蛇ㄇ？！》.">
+            <div class="sys-media">
+              <img src="assets/exhibition-sliding.jpg" alt="滑行維度 Sliding Dimension Skate Art Exhibition">
+            </div>
+            <div class="sys-body">
+              <div class="ps-meta"><span class="tag tag-accent" data-zh="策劃 &amp; 主視覺" data-en="Curator &amp; KV">策劃 &amp; 主視覺</span><span class="tag">2026</span></div>
+              <h3 data-zh="《滑行維度 Sliding Dimension》" data-en="Sliding Dimension Skate Exhibition">《滑行維度 Sliding Dimension》</h3>
+              <p data-zh="國北教大藝術館 201 展廳聯展（2026.03.27–04.02）。主導海報與展場視覺統籌，並展出親繪滑板《宇宙大爆炸 蛇ㄇ？！》。"
+                 data-en="NTUE Art Building Room 201 group show (Mar 27–Apr 2, 2026). Led key visual &amp; exhibition identity alongside my hand-painted skate deck.">
+                國北教大藝術館 201 展廳聯展（2026.03.27–04.02）。主導海報與展場視覺統籌，並展出親繪滑板《宇宙大爆炸 蛇ㄇ？！》。
+              </p>
+            </div>
+          </article>
+
+          <!-- Midnight Platform 3D Short -->
+          <article class="sys-card reveal delay-2" data-lightbox-src="assets/film-midnight-1.jpg" data-lightbox-title="《Midnight Platform》— 3D 動畫短片" data-lightbox-meta="Solo Blender 3D Animated Short · 2026" data-lightbox-desc="Created and animated solo in Blender (2026). Atmospheric subway-platform cinematography following a luminous winged silhouette. Music: Nato Kitch — I Will Feel Alive.">
+            <div class="sys-media">
+              <img src="assets/film-midnight-1.jpg" alt="Midnight Platform 3D Blender Animation Stills">
+            </div>
+            <div class="sys-body">
+              <div class="ps-meta"><span class="tag">Blender 3D</span><span class="tag">2026</span></div>
+              <h3>Midnight Platform</h3>
+              <p data-zh="獨立使用 Blender 完成完整 3D 動畫短片：從場景建模、光影氣氛、角色動態到電影感運鏡一手包辦。"
+                 data-en="Solo-directed, modeled, lit, and animated 3D short film built completely in Blender — cinematic mood meets surreal character motion.">
+                獨立使用 Blender 完成完整 3D 動畫短片：從場景建模、光影氣氛、角色動態到電影感運鏡一手包辦。
+              </p>
+            </div>
+          </article>
+
+          <!-- Music & Merch Row -->
+          <article class="sys-card reveal" data-lightbox-src="assets/design-noisy.jpg" data-lightbox-title="熱音社美宣《聒噪紛亂 NOISYCHAOTIC》" data-lightbox-meta="社團評鑑 A · Poster &amp; Typography · 2023" data-lightbox-desc="Event poster, custom display typography, and secret-report merch concept for Hualien High &amp; Hualien Girls' joint rock showcase. Club Evaluation Grade A.">
+            <div class="sys-media"><img src="assets/design-noisy.jpg" alt="NOISYCHAOTIC Joint Rock Concert Poster"></div>
+            <div class="sys-body">
+              <div class="ps-meta"><span class="tag tag-accent" data-zh="社團評鑑 A" data-en="Evaluation Grade A">社團評鑑 A</span><span class="tag">Typography</span></div>
+              <h3 data-zh="熱音成發《聒噪紛亂》與品牌 Logo" data-en="NOISYCHAOTIC &amp; Club Identities">熱音成發《聒噪紛亂》與品牌 Logo</h3>
+              <p data-zh="海報、原創標準字、周邊與社團評鑑 A 紀錄；含《搖滾補完計畫》與花女熱音彩色／單色識別。"
+                 data-en="Event key visuals, custom lettering, merch direction, and dual-version POP MUSIC logos — earning an A club evaluation.">
+                海報、原創標準字、周邊與社團評鑑 A 紀錄；含《搖滾補完計畫》與花女熱音彩色／單色識別。
+              </p>
+            </div>
+          </article>
+
+          <article class="sys-card reveal delay-1" data-lightbox-src="assets/design-starbucks.jpg" data-lightbox-title="星巴克聖誕主視覺 — 廣告文案期末專題" data-lightbox-meta="Commercial Key Visual · 2026" data-lightbox-desc="Four-part seasonal holiday campaign concept created for an advertising copywriting final project, exploring warmth, gifting, and soft 3D-inspired illustration.">
+            <div class="sys-media"><img src="assets/design-starbucks.jpg" alt="Starbucks Christmas Key Visual Campaign 2026"></div>
+            <div class="sys-body">
+              <div class="ps-meta"><span class="tag">Campaign</span><span class="tag">2026</span></div>
+              <h3 data-zh="星巴克聖誕主視覺企劃" data-en="Starbucks Holiday Key Visuals">星巴克聖誕主視覺企劃</h3>
+              <p data-zh="廣告文案期末專題：四幅連貫節慶商業主視覺，兼顧品牌辨識度與溫柔故事感。"
+                 data-en="4-part seasonal campaign series crafted for commercial storytelling, brand recognition, and cozy emotional pull.">
+                廣告文案期末專題：四幅連貫節慶商業主視覺，兼顧品牌辨識度與溫柔故事感。
+              </p>
+            </div>
+          </article>
+
+          <article class="sys-card reveal delay-2" data-lightbox-src="assets/design-logos.jpg" data-lightbox-title="原創字體與標誌設計合集" data-lightbox-meta="Logo &amp; Wordmark Suite" data-lightbox-desc="Chrome/iridescent ROCK &amp; HIP-HOP wordmark and Hualien Girls' POP MUSIC identity in full color and monochrome systems.">
+            <div class="sys-media"><img src="assets/design-logos.jpg" alt="ROCK &amp; HIP-HOP and POP MUSIC Logo Suite"></div>
+            <div class="sys-body">
+              <div class="ps-meta"><span class="tag">Logo</span><span class="tag">Y2K / Chrome</span></div>
+              <h3 data-zh="字體設計與潮流識別" data-en="Wordmarks &amp; Chrome Logos">字體設計與潮流識別</h3>
+              <p data-zh="橫跨 Y2K 雷射電鍍、塗鴉與幾何粗體，涵蓋《ROCK &amp; HIP-HOP》與《東嘻合併》活動視覺。"
+                 data-en="Expressive wordmarks spanning iridescent Y2K chrome, graffiti energy, and clean modular variants.">
+                橫跨 Y2K 雷射電鍍、塗鴉與幾何粗體，涵蓋《ROCK &amp; HIP-HOP》與《東嘻合併》活動視覺。
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ACT 06: FINE ART & ILLUSTRATION GALLERY ==================== -->
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-idx">04</span><span data-zh="精選創作典藏" data-en="CURATED ART ARCHIVE">精選創作典藏</span></div>
+            <h2 class="section-title" data-zh="每一幅原作，<em>點擊放大細看。</em>" data-en="Original works. <em>Open closer.</em>">每一幅原作，<em>點擊放大細看。</em></h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter artworks">
+            <button type="button" class="filter-btn active" data-filter="all" data-zh="全部" data-en="All">全部</button>
+            <button type="button" class="filter-btn" data-filter="fine" data-zh="純藝術・媒材" data-en="Fine Art">純藝術・媒材</button>
+            <button type="button" class="filter-btn" data-filter="digital" data-zh="數位插畫・委託" data-en="Digital">數位插畫・委託</button>
+            <button type="button" class="filter-btn" data-filter="exp" data-zh="3D・實驗・滑板" data-en="3D &amp; Lab">3D・實驗・滑板</button>
+            <button type="button" class="filter-btn" data-filter="design" data-zh="素描・水彩・海報" data-en="Studies &amp; Print">素描・水彩・海報</button>
+          </div>
+        </div>
+
+        <div class="masonry-grid" id="galleryGrid">
+          <!-- Populated cleanly from app.js with all real local artworks -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ACT 07: HONORS & VERIFIED TIMELINE ==================== -->
+    <section class="timeline-section" id="timeline">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-idx">05</span><span data-zh="里程碑與獲獎紀錄" data-en="MILESTONES &amp; HONORS">里程碑與獲獎紀錄</span></div>
+            <h2 class="section-title" data-zh="持續交付的<em>成長軌跡。</em>" data-en="Proof of relentless <em>momentum.</em>">持續交付的<em>成長軌跡。</em></h2>
+          </div>
+          <p class="section-desc"
+             data-zh="每一項皆源自真實履歷、官方成績單、展覽紀錄與公開競賽名單。"
+             data-en="Every milestone backed by local records, official transcripts, exhibitions, and public award archives.">
+            每一項皆源自真實履歷、官方成績單、展覽紀錄與公開競賽名單。
+          </p>
+        </div>
+
+        <div class="timeline-list">
+          <div class="tl-row reveal">
+            <div class="tl-year">2026</div>
+            <div class="tl-badge-col"><span class="tl-tag tl-gold" data-zh="產品與獎項" data-en="Launch &amp; Win">產品與獎項</span></div>
+            <div class="tl-content">
+              <h3 data-zh="Noky Habits 上架 App Store・2026 永續創新智慧黑客松 冠軍 &amp; 亞軍" data-en="Noky Habits App Store Launch · 2026 Hackathon 1st &amp; 2nd Place">Noky Habits 上架 App Store・2026 永續創新智慧黑客松 冠軍 &amp; 亞軍</h3>
+              <p data-zh="與團隊共同創立 Noky，負責 UI/UX 與商店展示視覺（2026 年 9 月上架）；同年黑客松以兩項提案包辦第一與第二名，並完成雙語約時間網站 Meetable。"
+                 data-en="Co-founded Noky and shipped Noky Habits (Sept 2026) and bilingual Meetable. Submitted two hackathon entries and swept both 1st and 2nd place.">
+                與團隊共同創立 Noky，負責 UI/UX 與商店展示視覺（2026 年 9 月上架）；同年黑客松以兩項提案包辦第一與第二名，並完成雙語約時間網站 Meetable。
+              </p>
+            </div>
+          </div>
+
+          <div class="tl-row reveal">
+            <div class="tl-year">2026</div>
+            <div class="tl-badge-col"><span class="tl-tag" data-zh="策展與 3D" data-en="Show &amp; 3D">策展與 3D</span></div>
+            <div class="tl-content">
+              <h3 data-zh="《滑行維度》滑板藝術展・《ONE SIX》體表總設計・《Midnight Platform》3D 短片" data-en="Sliding Dimension Exhibition · ONE SIX Chief Designer · Midnight Platform">《滑行維度》滑板藝術展・《ONE SIX》體表總設計・《Midnight Platform》3D 短片</h3>
+              <p data-zh="於國北教大藝術館 201 展廳舉辦滑板藝術聯展；統籌 116 級體育表演《ONE SIX》整套視覺；獨立完成 Blender 3D 動畫短片；同年亦於 115 學年度校慶運動會奪下女子乙組鐵餅第 6 名（13.03m）。"
+                 data-en="Co-curated NTUE Art Bldg Rm 201 skate-art show, directed the full 《ONE SIX》 visual identity, completed solo Blender short film, and placed 6th in NTUE Women's Discus (13.03m).">
+                於國北教大藝術館 201 展廳舉辦滑板藝術聯展；統籌 116 級體育表演《ONE SIX》整套視覺；獨立完成 Blender 3D 動畫短片；同年亦於 115 學年度校慶運動會奪下女子乙組鐵餅第 6 名（13.03m）。
+              </p>
+            </div>
+          </div>
+
+          <div class="tl-row reveal">
+            <div class="tl-year">2024–28</div>
+            <div class="tl-badge-col"><span class="tl-tag" data-zh="學業表現" data-en="Academics">學業表現</span></div>
+            <div class="tl-content">
+              <h3 data-zh="國立臺北教育大學 藝術與造形設計學系 藝術組" data-en="NTUE — B.A. in Arts and Design (Art Track)">國立臺北教育大學 藝術與造形設計學系 藝術組</h3>
+              <p data-zh="累積 68 學分、平均 88.79、GPA 4.08（班排 12/36）。素描、電腦動畫、互動藝術、繪畫表現、EMI 英語繪本創作、英語一二皆為 A+。預計 2028 年 6 月畢業。"
+                 data-en="68 credits earned, Avg 88.79, GPA 4.08 (Rank 12/36). A+ in Sketch, Computer Animation, Interactive Art, Painting Expression, and EMI Picture Book Creation. Expected June 2028.">
+                累積 68 學分、平均 88.79、GPA 4.08（班排 12/36）。素描、電腦動畫、互動藝術、繪畫表現、EMI 英語繪本創作、英語一二皆為 A+。預計 2028 年 6 月畢業。
+              </p>
+            </div>
+          </div>
+
+          <div class="tl-row reveal">
+            <div class="tl-year">2023–24</div>
+            <div class="tl-badge-col"><span class="tl-tag tl-gold" data-zh="全國獎項" data-en="National">全國獎項</span></div>
+            <div class="tl-content">
+              <h3 data-zh="全國學生美術比賽 漫畫類佳作《螢火夢夜》・花中 79 屆畢業歌〈驀然回首〉作詞／主唱" data-en="National Student Art Competition Honorable Mention · HLHS 79th Grad Song Lyricist &amp; Vocal">全國學生美術比賽 漫畫類佳作《螢火夢夜》・花中 79 屆畢業歌〈驀然回首〉作詞／主唱</h3>
+              <p data-zh="代表國立花蓮女子高級中學獲得 112 學年度全國漫畫類佳作（公開榜單可查）；跨校擔任花蓮高中第 79 屆畢業歌〈驀然回首〉作詞與主唱；花女校內美術比賽 3 次第一名（水彩×2、水墨×1）。"
+                 data-en="Won Honorable Mention (Comics) at the 112th National Student Art Competition with 《螢火夢夜》. Co-lead vocalist &amp; lyricist for HLHS 79th graduation song 〈驀然回首〉; 3× 1st place in school art contests.">
+                代表國立花蓮女子高級中學獲得 112 學年度全國漫畫類佳作（公開榜單可查）；跨校擔任花蓮高中第 79 屆畢業歌〈驀然回首〉作詞與主唱；花女校內美術比賽 3 次第一名（水彩×2、水墨×1）。
+              </p>
+            </div>
+          </div>
+
+          <div class="tl-row reveal">
+            <div class="tl-year">2021–22</div>
+            <div class="tl-badge-col"><span class="tl-tag" data-zh="國際與田調" data-en="Global &amp; Research">國際與田調</span></div>
+            <div class="tl-content">
+              <h3 data-zh="台日線上國際交流・《驛載光年》花蓮鐵道田野調查・國風國中美術班" data-en="Japan-Taiwan Online Exchange · Hualien Railway Fieldwork · Guofeng Art Class">台日線上國際交流・《驛載光年》花蓮鐵道田野調查・國風國中美術班</h3>
+              <p data-zh="2022 與日本大分舞鶴高等學校全英語發表《Something you may not know about Taiwan》；獨立製作花蓮鐵道文化手繪刊物；國風國中第 29 屆美術班畢業，曾獲 109 學年度花蓮縣賽平面設計類佳作《看見寶島》。"
+                 data-en="Presented full-English 《Something you may not know about Taiwan》 with Oita Maizuru HS (2022). Created illustrated railway heritage zine 《驛載光年》. Graduated Guofeng JHS 29th Art Class; 109th Hualien Graphic Design Honorable Mention.">
+                2022 與日本大分舞鶴高等學校全英語發表《Something you may not know about Taiwan》；獨立製作花蓮鐵道文化手繪刊物；國風國中第 29 屆美術班畢業，曾獲 109 學年度花蓮縣賽平面設計類佳作《看見寶島》。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ACT 08: COMMAND FOOTER / CTA ==================== -->
+    <footer class="contact-footer" id="contact">
+      <div class="container">
+        <div class="footer-hero reveal">
+          <div class="eyebrow"><span class="eyebrow-idx">06</span><span data-zh="合作・投資・委託" data-en="INVEST · COLLABORATE · COMMISSION">合作・投資・委託</span></div>
+          <h2 class="footer-title" data-zh="下一個讓人驚呼的產品，<br><em>現在就一起做出來。</em>" data-en="Let's ship the next thing<br><em>people fall in love with.</em>">下一個讓人驚呼的產品，<br><em>現在就一起做出來。</em></h2>
+
+          <div class="footer-cta-row">
+            <button type="button" class="email-copy-btn" id="copyEmailBtn" data-email="vannisatsai@gmail.com">
+              <span class="email-label" data-zh="點擊複製信箱" data-en="CLICK TO COPY EMAIL">點擊複製信箱</span>
+              <strong>vannisatsai@gmail.com</strong>
+            </button>
+            <button type="button" class="btn btn-primary btn-lg" id="footerBriefBtn" data-zh="開啟投資人一頁摘要 ↗" data-en="Open 1-Page Investor Brief ↗">開啟投資人一頁摘要 ↗</button>
+          </div>
+        </div>
+
+        <div class="footer-links-grid">
+          <div>
+            <span class="fl-head" data-zh="產品與專案" data-en="PRODUCTS">產品與專案</span>
+            <a href="https://apps.apple.com/us/search?term=Noky+Habits" target="_blank" rel="noreferrer">Noky Habits ↗</a>
+            <a href="https://meetable.noky.dev/" target="_blank" rel="noreferrer">Meetable ↗</a>
+            <a href="https://apps.apple.com/us/search?term=Den+Focus+Timer" target="_blank" rel="noreferrer">Den — Focus Timer ↗</a>
+            <a href="https://lightbopomofo.noky.dev/" target="_blank" rel="noreferrer">Light Bopomofo ↗</a>
+          </div>
+          <div>
+            <span class="fl-head" data-zh="社群與內容" data-en="SOCIAL &amp; MEDIA">社群與內容</span>
+            <a href="https://www.instagram.com/_vann1sa/" target="_blank" rel="noreferrer">Instagram @_vann1sa ↗</a>
+            <a href="https://www.youtube.com/@WaitReally-c3h" target="_blank" rel="noreferrer">YouTube · WaitReally ↗</a>
+            <a href="https://www.inprnt.com/gallery/vann1sa/" target="_blank" rel="noreferrer">INPRNT Prints ↗</a>
+            <a href="https://ko-fi.com/vann1sa" target="_blank" rel="noreferrer">Ko-fi Support ↗</a>
+          </div>
+          <div>
+            <span class="fl-head" data-zh="商店與其他" data-en="STORE &amp; NOTES">商店與其他</span>
+            <a href="https://vannisai.gumroad.com/" target="_blank" rel="noreferrer">Gumroad ↗</a>
+            <a href="#gallery" data-zh="精選作品集" data-en="Art Archive">精選作品集</a>
+            <a href="#systems" data-zh="品牌與策展" data-en="Brand Systems">品牌與策展</a>
+            <span class="fl-note" data-zh="台北・接受遠端全球合作" data-en="Taipei · Worldwide Remote">台北・接受遠端全球合作</span>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 KATHERINE M. TSAI (蔡牧蓉)</span>
+          <span class="pixel-tag">MADE TO BE REMEMBERED</span>
+          <span data-zh="藝術 × 產品 × 好奇心" data-en="ART × PRODUCT × CURIOSITY">藝術 × 產品 × 好奇心</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="lb-backdrop" id="lbBackdrop"></div>
+    <button type="button" class="lb-close" id="lbClose" aria-label="Close lightbox">×</button>
+    <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Previous artwork">‹</button>
+    <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next artwork">›</button>
+    <div class="lb-stage">
+      <div class="lb-img-wrap">
+        <img id="lbImg" src="" alt="">
+      </div>
+      <div class="lb-meta">
+        <span class="lb-sub" id="lbMeta"></span>
+        <h3 id="lbTitle"></h3>
+        <p id="lbDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== INVESTOR BRIEF MODAL ==================== -->
+  <div class="brief-modal" id="briefModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="briefTitle">
+    <div class="lb-backdrop" id="briefBackdrop"></div>
+    <div class="brief-card">
+      <div class="brief-head">
+        <div>
+          <span class="pixel-tag">EXECUTIVE SNAPSHOT · 2026</span>
+          <h3 id="briefTitle" data-zh="為什麼應該關注蔡牧蓉（Katherine M. Tsai）？" data-en="Why Back Katherine M. Tsai?">為什麼應該關注蔡牧蓉（Katherine M. Tsai）？</h3>
+        </div>
+        <button type="button" class="lb-close static-close" id="briefClose" aria-label="Close investor brief">×</button>
+      </div>
+
+      <div class="brief-stats">
+        <div><strong>7,113+</strong><span data-zh="IG 自然社群" data-en="Organic IG">IG 自然社群</span></div>
+        <div><strong>26K+</strong><span data-zh="最高 Reels" data-en="Peak Reel">最高 Reels</span></div>
+        <div><strong>#1 &amp; #2</strong><span data-zh="2026 黑客松" data-en="Hackathon">2026 黑客松</span></div>
+        <div><strong>4.08</strong><span data-zh="NTUE GPA" data-en="NTUE GPA">NTUE GPA</span></div>
+      </div>
+
+      <div class="brief-grid">
+        <div class="brief-block">
+          <h4 data-zh="01 · 已驗證的產品力" data-en="01 · Shipped Product Proof">01 · 已驗證的產品力</h4>
+          <p data-zh="共同創辦 Noky 團隊，已推出 <strong>Noky Habits</strong>（App Store，2026.09）、<strong>Meetable</strong>（meetable.noky.dev），並參與 <strong>Den — Focus Timer</strong> 視覺設計，非停留在紙上簡報的學生概念。"
+             data-en="Co-founded Noky; shipped <strong>Noky Habits</strong> (App Store, Sept 2026) and bilingual <strong>Meetable</strong>, plus creative assets for <strong>Den — Focus Timer</strong>. Real execution, not slideware.">
+            共同創辦 Noky 團隊，已推出 <strong>Noky Habits</strong>（App Store，2026.09）、<strong>Meetable</strong>（meetable.noky.dev），並參與 <strong>Den — Focus Timer</strong> 視覺設計，非停留在紙上簡報的學生概念。
+          </p>
+        </div>
+        <div class="brief-block">
+          <h4 data-zh="02 · 不可取代的審美護城河" data-en="02 · Unfair Aesthetic Moat">02 · 不可取代的審美護城河</h4>
+          <p data-zh="10 年美術科班訓練、全國學生美術比賽佳作、國北教大《ONE SIX》總設計師與《滑行維度》滑板展策展經驗，讓消費型產品擁有極高品牌辨識度與留存魅力。"
+             data-en="10+ years of fine art, national awards, NTUE 《ONE SIX》 Chief Designer, and exhibition curation give consumer software unmistakable soul and stickiness.">
+            10 年美術科班訓練、全國學生美術比賽佳作、國北教大《ONE SIX》總設計師與《滑行維度》滑板展策展經驗，讓消費型產品擁有極高品牌辨識度與留存魅力。
+          </p>
+        </div>
+        <div class="brief-block">
+          <h4 data-zh="03 · 尋找的機會" data-en="03 · Open Opportunities">03 · 尋找的機會</h4>
+          <p data-zh="消費級 App / IP 產品早期支持、品牌視覺統籌、UI/UX 設計合作、插畫商業委託與跨領域創新團隊。"
+             data-en="Seed backing &amp; advisors for consumer apps/IP, founding design collaborations, brand identity direction, and select commercial commissions.">
+            消費級 App / IP 產品早期支持、品牌視覺統籌、UI/UX 設計合作、插畫商業委託與跨領域創新團隊。
+          </p>
+        </div>
+      </div>
+
+      <div class="brief-foot">
+        <span data-zh="聯絡信箱：vannisatsai@gmail.com" data-en="Direct: vannisatsai@gmail.com">聯絡信箱：vannisatsai@gmail.com</span>
+        <button type="button" class="btn btn-primary btn-sm" id="briefCopyBtn" data-zh="複製信箱聯絡" data-en="Copy Email">複製信箱聯絡</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
